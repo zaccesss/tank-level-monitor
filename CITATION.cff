@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: If you use this work, please cite it as below.
+title: Tank Level Monitor
+abstract: >-
+  Firmware in C for an ATmega164P that watches a 500 litre water tank, runs a pump between two levels, raises an alarm when the tank is nearly empty and reports to a PC, tested on a simulated chip and measured on a lab board.
+authors:
+  - family-names: Adjei
+    given-names: Isaac
+    website: https://isaacadjei.me
+version: 1.0.0
+date-released: "2026-12-31"
+repository-code: https://github.com/zaccesss/tank-level-monitor
+license: MIT
+type: software
+keywords:
+  - avr
+  - atmega164p
+  - embedded systems
+  - c
+  - pwm
+  - uart
+  - hysteresis
