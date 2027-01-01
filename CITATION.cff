@@ -6,9 +6,15 @@ abstract: >-
 authors:
   - family-names: Adjei
     given-names: Isaac
+    orcid: "https://orcid.org/0009-0001-8298-5098"
+    affiliation: Aston University
     website: https://isaacadjei.me
 version: 1.0.0
 date-released: "2026-12-31"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25856763
+    description: Archive of every release on Zenodo
 repository-code: https://github.com/zaccesss/tank-level-monitor
 license: MIT
 type: software

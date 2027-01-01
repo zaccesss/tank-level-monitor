@@ -5,6 +5,7 @@ Firmware in C for an ATmega164P that watches a 500 litre water tank, runs the pu
 [![Tests](https://github.com/zaccesss/tank-level-monitor/actions/workflows/tests.yml/badge.svg)](https://github.com/zaccesss/tank-level-monitor/actions/workflows/tests.yml)
 [![Release](https://img.shields.io/github/v/release/zaccesss/tank-level-monitor?label=release)](https://github.com/zaccesss/tank-level-monitor/releases/latest)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-green.svg)](LICENSE)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25856763-blue.svg)](https://doi.org/10.5281/zenodo.25856763)
 
 ![The board with a 0 on its display, the red alarm LED lit and the yellow pump LED lit](images/cover.webp)
 
@@ -15,9 +16,9 @@ A tank level monitor sounds like a small job until the water sits exactly on the
 
 ## Watch it work
 
-[![A moment from the bench video: a finger on the button that silences the alarm, with the code for it beside the board](images/video.webp)](videos/bench.mp4)
+https://github.com/user-attachments/assets/79eee0f3-7e51-4b17-94ca-ae52e1d365d9
 
-Three minutes on the bench, with my voice and captions. The picture opens the video, which GitHub may offer as a download.
+Three minutes on the bench, with my voice and captions. The [full quality file](videos/bench.mp4) is in the repo too.
 
 ## What it does
 
